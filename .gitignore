@@ -1,0 +1,16 @@
+# Kişisel/gizli fatura verileri - ASLA repoya gitmemeli
+Gelen_Faturalar/*
+PDF_Ciktilari/*
+!Gelen_Faturalar/.gitkeep
+!PDF_Ciktilari/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+
+# Playwright
+.playwright/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
